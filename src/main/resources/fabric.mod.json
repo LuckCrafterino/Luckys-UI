@@ -7,7 +7,11 @@
 	"authors": [
 		"Lucky"
 	],
-	"contact": {},
+	"contact": {
+		"homepage": "https://modrinth.com/mod/luckys-ui",
+		"sources": "https://github.com/LuckCrafterino/Luckys-UI",
+		"issues": "https://github.com/LuckCrafterino/Luckys-UI/issues"
+	},
 	"license": "MIT",
 	"icon": "assets/luckysui/icon.png",
 	"environment": "client",

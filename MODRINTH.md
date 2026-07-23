@@ -5,7 +5,7 @@
 A complete crystal-PvP client toolkit — a 13-module HUD, render optimizations, and a deeply customizable theme system in one mod. **Every single feature is a toggle**, so you run exactly what you want and nothing else.
 
 <!-- IMAGE 1: 01-hud-ingame.png -->
-![Lucky's UI in game](IMAGE_URL_1)
+![Lucky's UI in game](https://raw.githubusercontent.com/LuckCrafterino/Luckys-UI/main/gallery/01-hud-ingame.png)
 
 ---
 
@@ -32,7 +32,7 @@ A complete crystal-PvP client toolkit — a 13-module HUD, render optimizations,
 **Drag-and-drop editor** with center/edge snapping, scroll to scale (50–300%), and `R` to reset whatever's under your cursor.
 
 <!-- IMAGE 2: 02-menu-hud.png -->
-![HUD settings](IMAGE_URL_2)
+![HUD settings](https://raw.githubusercontent.com/LuckCrafterino/Luckys-UI/main/gallery/02-menu-hud.png)
 
 ---
 
@@ -49,7 +49,7 @@ Cleaner screen during crystal fights.
 - **No vignette**
 
 <!-- IMAGE 3: 03-menu-render.png -->
-![Render settings](IMAGE_URL_3)
+![Render settings](https://raw.githubusercontent.com/LuckCrafterino/Luckys-UI/main/gallery/03-menu-render.png)
 
 ---
 
@@ -64,7 +64,7 @@ Most HUD mods give you a handful of preset colors. This one gives you **every** 
 - **UI feel** — animations on/off, click sounds on/off, corner radius for both menu and HUD
 
 <!-- IMAGE 4: 04-menu-theme.png -->
-![Theme settings](IMAGE_URL_4)
+![Theme settings](https://raw.githubusercontent.com/LuckCrafterino/Luckys-UI/main/gallery/04-menu-theme.png)
 
 ---
 
