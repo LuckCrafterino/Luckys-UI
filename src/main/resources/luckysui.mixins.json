@@ -1,0 +1,21 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "me.lucky.luckysui.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [],
+	"client": [
+		"ClientPlayerInteractionManagerAccessor",
+		"GameRendererMixin",
+		"InGameHudMixin",
+		"InGameOverlayRendererMixin",
+		"LivingEntityMixin",
+		"MouseMixin",
+		"ParticleManagerMixin",
+		"PlayerInventoryMixin",
+		"SimpleOptionAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

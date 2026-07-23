@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "luckysui",
+	"version": "${version}",
+	"name": "Lucky's UI",
+	"description": "A crystal-PvP focused client toolkit: a full HUD suite, render optimizations and cosmetics — every single feature togglable in-game. No automation, just clean utility.",
+	"authors": [
+		"Lucky"
+	],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/luckysui/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"me.lucky.luckysui.LuckysUIClient"
+		],
+		"modmenu": [
+			"me.lucky.luckysui.compat.ModMenuCompat"
+		],
+		"fabric-client-gametest": [
+			"me.lucky.luckysui.test.LuckysUITest"
+		]
+	},
+	"mixins": [
+		"luckysui.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"modmenu": "*"
+	}
+}
